@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+nav img{
+    width: 80px;
+    height: 40px;
+}
+nav{
+    width: 100%;height: 80px;
+    background: white;
+    display: flex;
+    align-items: center;
+    padding-left: 6%;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin-left: 20px;
+}
+.container{
+    width: 100%;
+    height: 90vh;
+    color: white;
+    padding-top: 27rem;
+    padding-left: 7rem;
+    background: url(https://media.audi.com/is/image/audi/microsites/audi-com/assets/innovation/product-innovation/technologies/a6-excellent-aerodynamics/1920x1080_Audi_A6_Designer_SG20225_0001_02.jpg?width=1920) no-repeat center/cover;
+}
+.container h1{
+    font-size: 50px;
+}
+.container p{
+    font-size: 25px;
+}
+.container button{
+    margin-top: 2rem;
+    width: 150px;
+    height: 60px;
+    border: none;
+    background-color: white;
+}
+.card1 h1{
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 10px;
+}
+.card2 img{
+    width: 400px;
+    height: 200px;
+}
+.card2 h1{
+    margin-top: 12px;
+    margin-bottom: 10px;
+}
+
+.card3{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    align-items: center;
+}
+.card4{
+margin-top: 10rem;
+margin-left: 5rem;
+}
+.card4 button{
+    margin-top: 2rem;
+    width: 150px;
+    height: 50px;
+    background-color: white;
+
+}
+.container2{
+    display: flex;
+}
+.card5 img{
+    width: 100%;
+    height: 400px;
+    margin-top: 5rem;
+}
+@media (max-width: 800px) {
+    .card3{
+        width: 100%;
+        display: block;
+    }
+    .card2 img{
+        margin-top: 15px;
+    }
+    .container2{
+        flex-direction: column;
+    }
+    nav{
+        flex-direction: column;
+        height: 45vh;
+    }
+    nav img{
+        margin-top: 15px;
+    }
+    nav ul{
+        text-align: center;
+        flex-direction: column;
+    }
+    .container{
+        padding: 3rem 2rem;
+    }
+    .container2 img{
+        width: 100%;
+    }
+    .card4{
+        margin-left: 2rem;
+    }
+}
